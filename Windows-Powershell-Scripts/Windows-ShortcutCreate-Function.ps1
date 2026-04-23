@@ -25,4 +25,5 @@ Function CreateShortcut{
     else {
         $Result_shortcutCreate = "[NO ACTION] Shortcut already exists."
     }
+    Write-Output "$Result_shortcutCreate"
 }
